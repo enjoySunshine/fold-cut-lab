@@ -1,0 +1,13 @@
+{
+  "name": "fold-cut-lab",
+  "version": "7.5.1",
+  "description": "Fold cut layout",
+  "license": "MIT",
+  "main": "index.js",
+  "scripts": {"test": "node --test"},
+  "dependencies": {
+    "@turf/helpers": "7.5.1",
+    "@turf/meta": "7.5.1",
+    "polyclip-ts": "0.16.8"
+  }
+}
